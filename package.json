@@ -6,9 +6,11 @@
   "scripts": {
     "start": "electron .",
     "test": "node tests/run-tests.mjs",
-    "verify": "electron . --verify"
+    "verify": "electron . --verify",
+    "build:portable": "node scripts/build-portable.mjs"
   },
   "devDependencies": {
+    "@electron/packager": "^20.3.1",
     "electron": "^45.7.0"
   }
 }

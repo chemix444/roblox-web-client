@@ -2,12 +2,25 @@
 
 A barless, standalone Roblox desktop client built on Electron using the **RoWeb** (`bchkipgnfmgenkbomilamdaiafakbdnd`) extension so games run directly inside the app via **Roblox Web Play** (`play.roblox.com`) and the native Roblox desktop client is never launched.
 
-## Launch
+## Download (Portable Windows `.zip`)
+
+1. Download **`Roblox-Web-Client-v1.0.0-win64-portable.zip`** from the [Releases](https://github.com/chemix444/roblox-web-client/releases) page.
+2. Extract the `.zip` anywhere (no admin rights or installer needed).
+3. Run **`Roblox Web Client.exe`**.
+
+## Run from Source
 
 Double-click **`launch.bat`** (or the **Roblox Web Client** Desktop shortcut), or run:
 
 ```powershell
+npm.cmd install
 npm.cmd start
+```
+
+To build the portable `.zip` yourself:
+
+```powershell
+npm.cmd run build:portable
 ```
 
 ## Features
