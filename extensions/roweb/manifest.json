@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "RoWeb",
+  "version": "0.2.1",
+  "description": "Join Roblox games in the browser via Web Play.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://*.roblox.com/*"
+  ],
+  "icons": {
+    "16": "logo.png",
+    "32": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "logo.png",
+      "32": "logo.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "RoWeb"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://play.roblox.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.roblox.com/*"
+      ],
+      "js": [
+        "join-button.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/globe.svg"
+      ],
+      "matches": [
+        "https://www.roblox.com/*"
+      ]
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "RoWeb_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

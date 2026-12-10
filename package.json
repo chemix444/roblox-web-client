@@ -1,0 +1,14 @@
+{
+  "name": "roblox-web-client",
+  "version": "1.0.0",
+  "description": "Roblox Electron desktop client powered by RoWeb (Web Play only)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/run-tests.mjs",
+    "verify": "electron . --verify"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
